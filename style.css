@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+}
+
+body {
+  background: #FFE7EE;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 15px;
+}
+
+.container {
+  background: #ffffff;
+  width: 100%;
+  max-width: 450px;
+  padding: 30px 28px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(37, 99, 235, 0.15);
+  border: 1px solid #e5efff;
+}
+
+h1 {
+  text-align: center;
+  color: #770737;
+  font-size: 24px;
+  margin-bottom: 24px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  color: #770737;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.5px solid #cfe0fb;
+  border-radius: 8px;
+  font-size: 14px;
+  background: #f8fbff;
+  transition: border 0.2s;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #A95C68;
+  background: #ffffff;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #A95C68;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #A95C68;
+}
+
+#transactionCounter {
+  margin-top: 16px;
+  font-weight: 600;
+  color: #A95C68;
+  font-size: 14px;
+}
+
+.bill-output {
+  margin-top: 14px;
+  background: #eef4ff;
+  border-radius: 10px;
+  padding: 16px;
+  font-family: 'Courier New', monospace;
+  font-size: 13.5px;
+  color: #1e293b;
+  white-space: pre-wrap;
+  min-height: 20px;
+  line-height: 1.6;
+}
+
+.status-msg {
+  margin-top: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.status-msg.error {
+  color: #dc2626;
+}
+
+.status-msg.success {
+  color: #16a34a;
+}
+
+.btn-row {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-row button {
+  width: 100%;
+}
+
+.reset-btn {
+  background: #e2e8f0;
+  color: #334155;
+  padding: 12px;
+}
+
+.reset-btn:hover {
+  background: #cbd5e1;
+}
